@@ -2,6 +2,10 @@
 
 Cheat external para CS2: roda em processo separado, overlay por cima do jogo, menu completo em português e inglês. Liga, configura, joga. Sem injeção no jogo, sem alterar o executável do CS2 — fecha o cheat e o jogo continua de pé.
 
+![Menu](assets/screenshots/menu.png)
+
+![Gameplay](assets/screenshots/gameplay.png)
+
 ---
 
 ## O que vem na caixa
